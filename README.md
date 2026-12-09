@@ -7,6 +7,10 @@
 
 픽셀 경계를 살려 웹에 표시하려면 이미지에 `image-rendering: pixelated`를 적용할 수 있습니다. 투명 배경이라 밝거나 어두운 화면에 같은 PNG를 쓸 수 있습니다.
 
+## 미리 보기
+
+[![업종명이 표시된 픽셀 아이콘 44종](preview.png)](preview.png)
+
 ## 제작 과정
 
 초기 입체 픽셀 시안은 [sprite-stacking](https://github.com/danielwh2/sprite-stacking)으로 만들었습니다. 이미지 시안 제작에는 [SpriteForge](https://github.com/marcelontime/spriteforge)의 프롬프트 생성 및 PNG 변환 코드와 ImageGen을 활용했습니다.
