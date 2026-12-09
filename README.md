@@ -15,3 +15,7 @@
 
 초기 입체 픽셀 시안은 [sprite-stacking](https://github.com/danielwh2/sprite-stacking)으로 만들었습니다. 이미지 시안 제작에는 [SpriteForge](https://github.com/marcelontime/spriteforge)의 프롬프트 생성 및 PNG 변환 코드와 ImageGen을 활용했습니다.
 
+## 라이선스
+
+이 저장소의 스프라이트와 문서는 배포자가 허락할 수 있는 권리 범위에서 [MIT 라이선스](LICENSE)로 제공합니다. 수정하거나 상업적으로 사용할 수 있으며, 복제본을 배포할 때는 `LICENSE`의 저작권 표시와 라이선스 전문을 함께 포함해 주세요.
+
